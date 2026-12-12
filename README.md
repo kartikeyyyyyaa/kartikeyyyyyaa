@@ -10,7 +10,10 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=B983FF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=100&lines=CSE+undergrad+who+treats+every+deadline+as+a+creative+constraint;if+it+isn't+slightly+overbuilt%2C+I'm+not+done+yet"/>
+<img src="https://komarev.com/ghpvc/?username=kartikeyyyyyaa&label=profile%20views&color=B983FF&style=flat-square"/>
+<a href="https://github.com/kartikeyyyyyaa?tab=followers"><img src="https://img.shields.io/github/followers/kartikeyyyyyaa?label=followers&style=flat-square&color=302b63"/></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=B983FF&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=90&lines=CSE+undergrad+who+treats+every+deadline+as+a+creative+constraint;if+it+isn't+slightly+overbuilt%2C+I'm+not+done+yet" alt="typing intro"/>
 
 </div>
 
@@ -90,13 +93,37 @@ An AI accountability agent (The Ken's Case Competition 2026) that diagnoses *why
 
 Python and JavaScript/React for most days; raw WebGL and GLSL shaders on the days an interface needs to feel more alive than the deadline really allows; whatever ML library the problem in front of me actually calls for, not the one that's trendy.
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,react,nodejs,html,css&perline=6" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,git,linux,vscode&perline=6" />
+</p>
+
+<br/>
+
+## GitHub, in numbers
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kartikeyyyyyaa&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f0c29&title_color=B983FF&icon_color=B983FF&text_color=c9d1d9&ring_color=B983FF"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikeyyyyyaa&layout=compact&langs_count=8&hide_border=true&bg_color=0f0c29&title_color=B983FF&text_color=c9d1d9"/>
+
+<img src="https://streak-stats.demolab.com?user=kartikeyyyyyaa&hide_border=true&background=0f0c29&ring=B983FF&fire=B983FF&currStreakLabel=B983FF&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=302b63"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kartikeyyyyyaa&hide_border=true&area=true&bg_color=0f0c29&color=c9d1d9&title_color=B983FF&line=B983FF&point=ffffff&area_color=302b63" width="100%"/>
+
+</div>
+
 <br/>
 
 <div align="center">
 
 ## 🐍 Contribution Snake
 
-<img src="https://raw.githubusercontent.com/kartikeyyyyyaa/kartikeyyyyyaa/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kartikeyyyyyaa/kartikeyyyyyaa/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kartikeyyyyyaa/kartikeyyyyyaa/output/github-contribution-grid-snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/kartikeyyyyyaa/kartikeyyyyyaa/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
 
 <br/>
 
