@@ -27,7 +27,7 @@ CONFIG = {
     "display_name": "Kartikeya Shukla",
     "tagline": "CSE Undergrad · Hackathon Builder · Full-Stack + ML + Systems",
     "pills_max": 5,                      # language pills on the hero card
-    "ignore_languages": ["Jupyter Notebook"],
+    "ignore_languages": ["Jupyter Notebook", "HTML"],
     # Terminal card. ("$", text) = command, ("", text) = output line
     "terminal": [
         ("$", "cat build_philosophy.txt"),
